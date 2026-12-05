@@ -1,0 +1,15 @@
+# For the PHP setup on cPanel (submit.php). Not needed for the Python or
+# Node.js setups — cPanel writes its own .htaccess for those.
+
+DirectoryIndex index.html
+
+# Send the website's form requests to submit.php
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^api/(volunteer|speaker)/?$ submit.php?form=$1 [L,QSA]
+</IfModule>
+
+# Never let anyone download the data files or server code from the web
+<FilesMatch "\.(csv|py)$|^(server\.js|passenger_wsgi\.py)$">
+  Require all denied
+</FilesMatch>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Involved | Dr. Sean A. Spence for Supervisor</title>
+<meta name="description" content="Volunteer with Dr. Sean A. Spence's campaign for Potomac District Supervisor.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="brand"><b>Dr. Sean A. Spence</b><span>for Supervisor · Potomac District</span></a>
+    <nav aria-label="Main">
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="issues.html">Issues</a></li>
+        <li><a href="join.html" aria-current="page">Get Involved</a></li>
+        <li class="menu-donate"><a href="https://secure.actblue.com/donate/sean-spence-3">Donate</a></li>
+      </ul>
+    </nav>
+    <a href="https://secure.actblue.com/donate/sean-spence-3" class="btn btn-amber">Donate</a>
+    <button class="menu-btn" aria-label="Open menu" aria-controls="menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<section class="page-hero split">
+  <div class="wrap">
+    <div class="on-dark">
+      <span class="eyebrow">Get Involved</span>
+      <h1>Join the Campaign</h1>
+      <p>This campaign is powered by neighbors. Sign up and our team will reach out with ways to help in your part of the Potomac District. No experience needed.</p>
+      <ul class="checks">
+        <li><span><b>Door knocking:</b> Talk with neighbors about the plan.</span></li>
+        <li><span><b>Yard signs:</b> Show your support where you live.</span></li>
+        <li><span><b>Precinct captain:</b> Organize volunteers in your precinct.</span></li>
+      </ul>
+    </div>
+    <!-- Join form: sends to the campaign Google Form (see forms.js) -->
+    <form class="join-form" data-form="volunteer" aria-labelledby="su-title">
+      <div class="jf-head">
+        <span class="jf-kicker">Volunteer</span>
+        <h2 class="jf-title" id="su-title">Volunteer Sign-Up</h2>
+        <p class="jf-sub">Pick as many ways to help as you like.</p>
+      </div>
+      <div class="jf-field">
+        <label for="su-name">Full name</label>
+        <input id="su-name" name="full_name" type="text" placeholder="Jane Smith" autocomplete="name" maxlength="120" required>
+      </div>
+      <div class="jf-field">
+        <label for="su-email">Email</label>
+        <input id="su-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" maxlength="160" required>
+      </div>
+      <fieldset class="jf-field">
+        <legend>I can help with</legend>
+        <div class="jf-chips">
+          <label class="jf-chip"><input type="checkbox" name="help" value="Door knocking"><span class="box" aria-hidden="true"></span>Door knocking</label>
+          <label class="jf-chip"><input type="checkbox" name="help" value="Yard signs"><span class="box" aria-hidden="true"></span>Yard signs</label>
+          <label class="jf-chip"><input type="checkbox" name="help" value="Precinct captain"><span class="box" aria-hidden="true"></span>Precinct captain</label>
+        </div>
+      </fieldset>
+      <div class="hp" aria-hidden="true">
+        <label for="su-website">Leave this empty</label>
+        <input id="su-website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <button type="submit" class="btn btn-amber jf-submit">Sign Up <span aria-hidden="true">→</span></button>
+      <p class="form-note" role="status" aria-live="polite"></p>
+      <p class="jf-privacy">We'll only use your info to contact you about the campaign.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <b>DrSeanSpence.com</b>
+        <p>Tested in Command. Trusted in Finance. Dedicated to Dumfries &amp; the Potomac District in Prince William County.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="index.html">Home</a></li><li><a href="issues.html">On the Issues</a></li></ul>
+      </div>
+      <div>
+        <h4>Take Action</h4>
+        <ul><li><a href="join.html">Volunteer</a></li><li><a href="https://secure.actblue.com/donate/sean-spence-3">Donate</a></li></ul>
+      </div>
+    </div>
+    <div class="paid-for">
+      <span class="box">Paid for by [Committee Name]</span>
+      <span>© 2026 Dr. Sean A. Spence for Supervisor · Potomac Magisterial District</span>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+<script src="forms.js"></script>
+</body>
+</html>
